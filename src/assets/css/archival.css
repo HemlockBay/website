@@ -117,7 +117,8 @@ img {
   color: var(--brass);
 }
 
-.masthead__nav a[aria-current="page"] {
+.masthead__nav a[aria-current="page"],
+.masthead__nav a[aria-current="location"] {
   color: var(--ink);
 }
 
