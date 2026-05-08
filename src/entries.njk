@@ -11,7 +11,7 @@ permalink: "/entries/"
   <p class="specimen__common">Classified specimens of record</p>
 </header>
 
-<ul class="catalogue-list">
+<ul class="catalogue-list" role="list">
   {% for entry in collections.entries %}
     <li>
       {% if entry.data.tab %}
@@ -20,7 +20,7 @@ permalink: "/entries/"
         <span class="catalogue-list__plate" aria-hidden="true">&mdash;</span>
       {% endif %}
       <a href="{{ entry.url }}">
-        <em>{{ entry.data.binomial or entry.data.title }}</em>{% if entry.data.common %} &middot; {{ entry.data.common }}{% endif %}
+        <em{% if entry.data.binomial %} lang="la"{% endif %}>{{ entry.data.binomial or entry.data.title }}</em>{% if entry.data.common %}<span aria-hidden="true"> &middot; </span>{{ entry.data.common }}{% endif %}
       </a>
     </li>
   {% endfor %}
