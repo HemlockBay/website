@@ -291,6 +291,7 @@ hr {
 
 .catalogue-list a {
   border: 0;
+  border-bottom: 1px solid transparent;
   color: var(--ink);
   flex: 1;
 }
@@ -298,6 +299,7 @@ hr {
 .catalogue-list a:hover,
 .catalogue-list a:focus-visible {
   color: var(--brass);
+  border-bottom-color: currentColor;
 }
 
 .catalogue-list em {
