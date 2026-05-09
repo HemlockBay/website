@@ -1,10 +1,11 @@
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <header class="masthead">
   <p class="masthead__title"><a href="/">{{ site.title }}</a></p>
-  <p class="masthead__tagline">{{ site.motto }}</p>
+  <p class="masthead__tagline" lang="la">{{ site.motto }}</p>
+  {% set _section = page.url.split('/')[1] %}
   <nav class="masthead__nav" aria-label="Primary">
-    <a href="/entries/">Catalogue</a>
-    <a href="/institutions/">Institutions</a>
-    <a href="/shop/">The Shop</a>
+    <a href="/entries/"{% if _section == "entries" %} aria-current="page"{% endif %}>Catalogue</a>
+    <a href="/institutions/"{% if _section == "institutions" %} aria-current="page"{% endif %}>Institutions</a>
+    <a href="/shop/"{% if _section == "shop" %} aria-current="page"{% endif %}>The Shop</a>
   </nav>
 </header>
