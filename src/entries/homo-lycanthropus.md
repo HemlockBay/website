@@ -9,7 +9,7 @@ institute: "HBICS"
 
 ## Taxonomic Note
 
-*Homo lycanthropus* (Common werewolf) represents a rare and profoundly aberrant condition in which human skeletal morphology undergoes periodic and extreme lupine distortion, resulting in a hybridized form characterized by digitigrade posture, elongation of the facial bones, and hypertrophy of the appendicular skeleton.
+<em lang="la">Homo lycanthropus</em> (Common werewolf) represents a rare and profoundly aberrant condition in which human skeletal morphology undergoes periodic and extreme lupine distortion, resulting in a hybridized form characterized by digitigrade posture, elongation of the facial bones, and hypertrophy of the appendicular skeleton.
 
 ## Etiological Debate (HBICS)
 
