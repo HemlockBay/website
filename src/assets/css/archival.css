@@ -108,7 +108,7 @@ img {
   color: var(--ink-dim);
   border: 0;
   margin: 0 1rem;
-  padding: 0.35rem 0;
+  padding: 0.5rem 0;
   display: inline-block;
 }
 
@@ -222,7 +222,7 @@ hr {
 }
 
 .rule--ornate::before {
-  content: "❦";
+  content: "❦" / "";
   display: block;
   font-size: 1rem;
 }
