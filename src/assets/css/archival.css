@@ -117,6 +117,10 @@ img {
   color: var(--brass);
 }
 
+.masthead__nav [aria-current="page"] {
+  color: var(--ink);
+}
+
 /* -- Headings -------------------------------------------------- */
 h1, h2, h3, h4 {
   font-family: var(--serif-display);
@@ -387,5 +391,24 @@ hr {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  /* Restore underlines on links whose border-bottom decorative underlines are suppressed */
+  .masthead__title a,
+  .masthead__nav a,
+  .catalogue-list a {
+    text-decoration: underline;
+  }
+
+  /* Skip link border uses a system color so it remains visible */
+  .skip-link {
+    border: 2px solid ButtonText;
+  }
+
+  /* Focus outline defers to system Highlight colour */
+  :focus-visible {
+    outline-color: Highlight;
   }
 }
