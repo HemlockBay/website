@@ -1,5 +1,6 @@
 module.exports = {
   layout: "layouts/institution.njk",
   tags: ["institutions"],
-  permalink: "/institutions/{{ page.fileSlug }}/"
+  permalink: "/institutions/{{ page.fileSlug }}/",
+  motto_lang: "la"
 };
