@@ -12,7 +12,7 @@
   /* Parchment hierarchy */
   --ink:            #e8dfc9;
   --ink-dim:        #b8ad93;
-  --ink-faint:      #857b65;
+  --ink-faint:      #8d8372;  /* #8d8372 on #0e0b08 ≈ 5.2:1, meets WCAG 1.4.3 AA */
 
   /* Muted brass, used sparingly */
   --brass:          #a68853;
@@ -290,7 +290,7 @@ hr {
 }
 
 .catalogue-list a {
-  border: 0;
+  border-bottom: 1px solid var(--rule);
   color: var(--ink);
   flex: 1;
 }
@@ -298,6 +298,7 @@ hr {
 .catalogue-list a:hover,
 .catalogue-list a:focus-visible {
   color: var(--brass);
+  border-bottom-color: var(--brass);
 }
 
 .catalogue-list em {
